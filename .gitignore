@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment Variables (Keep these secret!)
+.env
+client/.env
+server/.env
+.env.*
+!.env.example
+
+# Build outputs
+client/dist/
+client/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Ignore uploaded test images
+server/uploads/*
+!server/uploads/.gitkeep
